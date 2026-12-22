@@ -1,21 +1,21 @@
-// Printer excuse for jamming again, first entry.
-// Sixteen candidates, the literary printer won.
-// Denying the jam is the boldest opening move.
-// Printers stopping to read is a fresh premise.
+// Printer jam excuse rewrite, round two entry.
+// Previous round ranked 3345 of 3829, paid to five.
+// Sixteen fresh candidates were written this round.
+// The standards line won the set clearly.
 // Page three gives the scene a precise location.
-// The thesis comment lands the personal sting.
-// Frankly signals an intervention is coming.
-// We need to talk borrows relationship language.
-// The machine becomes a disappointed supervisor.
-// Deadline pressure makes the timing cruel.
-// Paper jam as literary criticism, not failure.
-// One sentence, two beats, clean punchline.
-// The owner is judged by their own hardware.
-// Specificity separates it from generic jokes.
-// Revision two: thesis intervention kept as punchline.
-// Final check: denial, evidence, intervention, one line.
+// Per my last email is instantly recognizable.
+// I have standards makes the printer the judge.
+// The machine refuses on taste, not mechanics.
+// Office passive-aggression is the shared pain.
+// One sentence, evidence first, verdict last.
+// The origami paper was the runner-up angle.
+// Revision one: standards kept as the punchline.
+// Revision two: wording locked, no extra clauses.
+// Final check: one line, stands alone, done.
+// Edit one this session: standards verdict confirmed.
+// Edit two this session: final line locked for submission.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "I didn't jam; I stopped to read page three, and frankly, we need to talk about your thesis.";
+  "I jammed because page three contained the words 'per my last email' and I have standards.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
