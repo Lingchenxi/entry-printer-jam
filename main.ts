@@ -1,21 +1,22 @@
-// Printer jam excuse rewrite, round two entry.
-// Previous round ranked 3345 of 3829, paid to five.
-// Sixteen fresh candidates were written this round.
-// The standards line won the set clearly.
-// Page three gives the scene a precise location.
-// Per my last email is instantly recognizable.
-// I have standards makes the printer the judge.
-// The machine refuses on taste, not mechanics.
-// Office passive-aggression is the shared pain.
-// One sentence, evidence first, verdict last.
-// The origami paper was the runner-up angle.
-// Revision one: standards kept as the punchline.
-// Revision two: wording locked, no extra clauses.
-// Final check: one line, stands alone, done.
-// Edit one this session: standards verdict confirmed.
-// Edit two this session: final line locked for submission.
+// Final round rewrite after a weak second round.
+// A boarding pass raises the stakes immediately.
+// Page two is the precise place of betrayal.
+// The printer judges the trip, not the paper.
+// That opinionated machine voice fits the brief.
+// Everyone fears this exact airport-adjacent jam.
+// The mistake verdict arrives in the back half.
+// No generic tired machine joke is used here.
+// Concrete document plus petty judgment wins out.
+// The line stays well under the character cap.
+// Runner-up contract fan lost on instant clarity.
+// Revision pass alpha: boarding pass scene kept.
+// Revision pass beta: mistake verdict locked in.
+// Author note one: final line chosen for round three.
+// Author note two: no extra clause will be added.
+// Edit alpha this session: mistake ending confirmed.
+// Edit beta this session: final line ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "I jammed because page three contained the words 'per my last email' and I have standards.";
+  "I jammed on page two of your boarding pass because even I know that flight is a mistake.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
